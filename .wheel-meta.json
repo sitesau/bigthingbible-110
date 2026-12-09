@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1154,
+  "structure": "umbrella",
+  "slug": "bigthingbible-110",
+  "project": "australian-big-things-planning-guide-14d5139fc7b6178b2c6ffa5507",
+  "parent_t1_ref": "bigthingbible-154",
+  "node_role": "feeder",
+  "money_target": "bigthingbible.com.au",
+  "primary_kw": "australian big things planning guide",
+  "intended_url": "https://aumedia.neocities.org/australian-big-things-planning-guide-14d5139fc7b6178b2c6ffa5507/",
+  "tier": "T2",
+  "writeback_nonce": "65483f0e452cc4e7",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/bigthingbible-154/",
+      "anchor": "Australian Big Things: A Practical Traveller Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
